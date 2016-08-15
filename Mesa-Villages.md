@@ -60,7 +60,7 @@ Spawn and the early exploration
 **Bywater**
 - Another small village near wood and plains
 - xyz: 2257 68 -414
-- ![Bywater](http://imgur.com/Po66GpZ)
+- ![Bywater](http://i.imgur.com/Po66GpZ.jpg)
 
 **The Far Cabin**
 - Small cabin in the furthest travelled east
