@@ -5,9 +5,9 @@ Villages directory.
 Spawn and the early exploration
 
 **The bungalow** 
-little establishment near spawn point
-xyz: 142 98 -151
-![Bungalow](http://i.imgur.com/S6CmICS.jpg)
+- little establishment near spawn point
+- xyz: 142 98 -151
+- ![Bungalow](http://i.imgur.com/S6CmICS.jpg)
 
 **JTs Castle**
 xyz: 8 76 -160
