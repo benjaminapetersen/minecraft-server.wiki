@@ -1,5 +1,10 @@
 Villages directory.
 
+## Known World
+- first, need a good map for context. standard north, south, east, west
+
+![World map](http://i.imgur.com/coezGLe.jpg)
+
 ## Close To Home 
 
 Spawn and the early exploration
