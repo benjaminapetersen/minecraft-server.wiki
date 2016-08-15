@@ -18,6 +18,16 @@ The first desert village. is where Asmo landed w/a castle
 xyz:-131 71 -471
 ![Geruda Village](http://i.imgur.com/QCWIDC0.jpg)
 
+**Potos Village**
+Second desert village, past Geruda village, has a desert temple right on the edge
+xyz: -389 82 -1349
+![Potos](http://i.imgur.com/sGpkK3j.jpg)
+
+**Kokiri Village**
+Acacia village, route via Geruda then Potos
+xyz: -387 70 -1765
+![Kokiri](http://i.imgur.com/48FlZBF.jpg)
+
 **Edoras**
 The castle of horses
 xyz:461 78 -548
