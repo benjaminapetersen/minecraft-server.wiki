@@ -3,11 +3,11 @@ Villages directory.
 **The bungalow** 
 little establishment near spawn point
 xyz: 142, 98, -151
-![Bungalow](http://iimgur.com/S6CmICS.jpg)
+![Bungalow](http://i.imgur.com/S6CmICS.jpg)
 
 **JTs Castle**
 xyz: 8,76,-160
-![JT Castle](http://iimgur.com/BeBZMVj.jpg)
+![JT Castle](http://i.imgur.com/BeBZMVj.jpg)
 
 **Geruda Village **
 The first desert village
