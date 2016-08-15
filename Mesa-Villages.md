@@ -10,37 +10,37 @@ Spawn and the early exploration
 - ![Bungalow](http://i.imgur.com/S6CmICS.jpg)
 
 **JTs Castle**
-xyz: 8 76 -160
-![JT Castle](http://i.imgur.com/BeBZMVj.jpg)
+- xyz: 8 76 -160
+- ![JT Castle](http://i.imgur.com/BeBZMVj.jpg)
 
 **Geruda Village**
-The first desert village. is where Asmo landed w/a castle
-xyz:-131 71 -471
-![Geruda Village](http://i.imgur.com/QCWIDC0.jpg)
+- The first desert village. is where Asmo landed w/a castle
+- xyz:-131 71 -471
+- ![Geruda Village](http://i.imgur.com/QCWIDC0.jpg)
 
 **Potos Village**
-Second desert village, past Geruda village, has a desert temple right on the edge
-xyz: -389 82 -1349
-![Potos](http://i.imgur.com/sGpkK3j.jpg)
+- Second desert village, past Geruda village, has a desert temple right on the edge
+- xyz: -389 82 -1349
+- ![Potos](http://i.imgur.com/sGpkK3j.jpg)
 
 **Kokiri Village**
-Acacia village, route via Geruda then Potos
-xyz: -387 70 -1765
-![Kokiri](http://i.imgur.com/48FlZBF.jpg)
+- Acacia village, route via Geruda then Potos
+- xyz: -387 70 -1765
+- ![Kokiri](http://i.imgur.com/48FlZBF.jpg)
 
 **Edoras**
-The castle of horses
-xyz:461 78 -548
-![Edoras](http://i.imgur.com/jKDAJzn.jpg)
+- The castle of horses
+- xyz:461 78 -548
+- ![Edoras](http://i.imgur.com/jKDAJzn.jpg)
 
 **Kings Landing**
-The acacia village with the flying castle
-xyz: 660 87 -1397
-![Kings Landing](http://i.imgur.com/Pula0PU.jpg)
+- The acacia village with the flying castle
+- xyz: 660 87 -1397
+- ![Kings Landing](http://i.imgur.com/Pula0PU.jpg)
 
 **Bree**
-Acacia wood village just past Kings Landing
-xyz: 165 84 -1139
+- Acacia wood village just past Kings Landing
+- xyz: 165 84 -1139
 
 ![](http://i.imgur.com/Jn1aZaK.jpg)
 
@@ -48,33 +48,33 @@ xyz: 165 84 -1139
 ## To The East
 
 **Hobbiton**
-A small village near coastline right between spruce & dark oak forests
-xyz: 1931 71 -297
-![Hobbiton](http://i.imgur.com/UkKmZ5l.jpg)
+- A small village near coastline right between spruce & dark oak forests
+- xyz: 1931 71 -297
+- ![Hobbiton](http://i.imgur.com/UkKmZ5l.jpg)
 
 **Bywater**
-Another small village near wood and plains
-xyz: 2257 68 -414
-![Bywater](http://imgur.com/Po66GpZ)
+- Another small village near wood and plains
+- xyz: 2257 68 -414
+- ![Bywater](http://imgur.com/Po66GpZ)
 
 **The Far Cabin**
-Small cabin in the furthest travelled east
-xyz: 2933 63 -247
-![The Far Cabin](http://i.imgur.com/CuikVQN.jpg)
+- Small cabin in the furthest travelled east
+- xyz: 2933 63 -247
+- ![The Far Cabin](http://i.imgur.com/CuikVQN.jpg)
 
 ## To The West
 
 To the west is the way to the first jungle found in minecraft explorations
 
 **Unnamed village 1**
-xyz: -1714 86 -1393
-![](http://i.imgur.com/vHuT8xF.jpg)
+- xyz: -1714 86 -1393
+- ![](http://i.imgur.com/vHuT8xF.jpg)
 
 **Unnamed village 2**
-xyz: -2149 81 -998
-![](http://i.imgur.com/B79t08J.jpg)
+- xyz: -2149 81 -998
+- ![](http://i.imgur.com/B79t08J.jpg)
 
 **Igloo dungeon**
-random igloo with 2 villagers trapped deep underground
-xyz: -2357 66 1183
-![](http://i.imgur.com/OytgCYw.jpg)
+- random igloo with 2 villagers trapped deep underground
+- xyz: -2357 66 1183
+- ![](http://i.imgur.com/OytgCYw.jpg)
