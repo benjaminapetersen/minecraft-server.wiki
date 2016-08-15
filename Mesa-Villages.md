@@ -54,3 +54,16 @@ xyz: 2933,63,-247
 
 ## To The West
 
+To the west is the way to the first jungle found in minecraft explorations
+
+**Unnamed village 1**
+xyz: -1714 86 -1393
+![](http://imgur.com/vHuT8xF)
+
+**Unnamed village 2**
+xyz: -2149 81 -998
+
+
+**Igloo dungeon**
+random igloo with 2 villagers trapped deep underground
+xyz: -2357 66 1183
