@@ -50,7 +50,7 @@ xyz: 2257 68 -414
 **The Far Cabin**
 Small cabin in the furthest travelled east
 xyz: 2933,63,-247
-http://imgur.com/CuikVQN
+![The Far Cabin](http://i.imgur.com/CuikVQN.jpg)
 
 ## To The West
 
