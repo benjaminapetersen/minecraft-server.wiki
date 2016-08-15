@@ -78,3 +78,8 @@ To the west is the way to the first jungle found in minecraft explorations
 - random igloo with 2 villagers trapped deep underground
 - xyz: -2357 66 1183
 - ![](http://i.imgur.com/OytgCYw.jpg)
+
+**Jungle Lighthouse**
+- Jungle Temple is nearby
+- xyz:-2971 66 379
+- ![](http://i.imgur.com/PgI5zTr.jpg)
