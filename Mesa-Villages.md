@@ -80,9 +80,13 @@ To the west is the way to the first jungle found in minecraft explorations
 - ![](http://i.imgur.com/B79t08J.jpg)
 
 **Unnamed village 3**
-Probably the closest to JT in the jungle
 - xyz: -3304 76 -1547
 - ![](http://i.imgur.com/TVi4eVH.jpg)
+
+**Unnamed village 4**
+Probably the closest to JT in the jungle
+- xyz: -3889 76 -978
+- ![](http://i.imgur.com/gEp4KA3.jpg)
 
 **Igloo dungeon**
 - random igloo with 2 villagers trapped deep underground
