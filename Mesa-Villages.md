@@ -18,9 +18,13 @@ xyz:-131,71,-471
 The castle of horses
 xyz:
 
+**Kings Landing**
+The village with the flying castle
+xyz: 660,87,-1397
+![Kings Landing](http://i.imgur.com/Pula0PU.jpg)
 
 **Bree**
-Acacia wood village that is close but relatively ignored
+Acacia wood village just past Kings Landing
 xyz: 165, 84, -1139
 
 ![](http://i.imgur.com/Jn1aZaK.jpg)
