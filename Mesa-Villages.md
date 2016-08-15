@@ -9,17 +9,18 @@ xyz: 142, 98, -151
 xyz: 8,76,-160
 ![JT Castle](http://i.imgur.com/BeBZMVj.jpg)
 
-**Geruda Village **
+**Geruda Village**
 The first desert village
 xyz:-131,71,-471
 ![Geruda Village](http://i.imgur.com/QCWIDC0.jpg)
 
 **Edoras**
 The castle of horses
-xyz:
+xyz:461, 78,-548
+![Edoras](http://i.imgur.com/jKDAJzn.jpg)
 
 **Kings Landing**
-The village with the flying castle
+The acacia village with the flying castle
 xyz: 660,87,-1397
 ![Kings Landing](http://i.imgur.com/Pula0PU.jpg)
 
