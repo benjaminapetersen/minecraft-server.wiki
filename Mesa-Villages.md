@@ -1,5 +1,9 @@
 Villages directory.
 
+## Close To Home 
+
+Spawn and the early exploration
+
 **The bungalow** 
 little establishment near spawn point
 xyz: 142, 98, -151
@@ -29,3 +33,24 @@ Acacia wood village just past Kings Landing
 xyz: 165, 84, -1139
 
 ![](http://i.imgur.com/Jn1aZaK.jpg)
+
+
+## To The East
+
+**Hobbiton**
+A small village near coastline right between spruce & dark oak forests
+xyz: 1931, 71, -297
+![Hobbiton](http://i.imgur.com/UkKmZ5l.jpg)
+
+**Bywater**
+Another small village near wood and plains
+xyz: 2257 68 -414
+![Bywater](http://imgur.com/Po66GpZ)
+
+**The Far Cabin**
+Small cabin in the furthest travelled east
+xyz: 2933,63,-247
+http://imgur.com/CuikVQN
+
+## To The West
+
