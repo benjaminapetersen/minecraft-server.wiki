@@ -4,14 +4,7 @@ seed: 365978173262352033
 
 ## Villages
 
-Villages should be named just to make it kind of easy to keep track of whats going on.
-
-- Desert Village 1 (plx rename, it has signs)
-  - x: ? y: ? z: ? coords
-- Desert Village 2
-- Desert Village 3
-- Acacia Village 1
-- Acacia Village 2
+There are a lot of villages in this world. See the [[Mesa Villages]] page.
 
 ## Temples
 - Desert Temple 1
