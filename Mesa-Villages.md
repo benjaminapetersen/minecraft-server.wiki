@@ -62,7 +62,7 @@ xyz: -1714 86 -1393
 
 **Unnamed village 2**
 xyz: -2149 81 -998
-
+![](http://i.imgur.com/B79t08J.jpg)
 
 **Igloo dungeon**
 random igloo with 2 villagers trapped deep underground
