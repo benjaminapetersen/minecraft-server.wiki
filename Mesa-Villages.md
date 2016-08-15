@@ -67,3 +67,4 @@ xyz: -2149 81 -998
 **Igloo dungeon**
 random igloo with 2 villagers trapped deep underground
 xyz: -2357 66 1183
+![](http://i.imgur.com/a/zgxC7.jpg)
