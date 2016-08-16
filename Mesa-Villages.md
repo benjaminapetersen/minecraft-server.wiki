@@ -33,6 +33,11 @@ Spawn and the early exploration
 - xyz: -387 70 -1765
 - ![Kokiri](http://i.imgur.com/48FlZBF.jpg)
 
+**Unnamed Village**
+- Past Kokiri, then to west towards jungle
+- xyz: -834 70 -1861
+- ![](http://i.imgur.com/x4UV045.jpg)
+
 **Edoras**
 - The castle of horses
 - xyz:461 78 -548
