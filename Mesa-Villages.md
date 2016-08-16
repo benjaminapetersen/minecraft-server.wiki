@@ -3,7 +3,7 @@ Villages directory.
 ## Known World
 - first, need a good map for context. standard north, south, east, west
 
-![World map](http://i.imgur.com/Uvl5PHq.jpg)
+![World map](http://i.imgur.com/JPBI0e3.jpg)
 
 ## Close To Home 
 
