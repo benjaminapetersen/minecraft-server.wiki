@@ -88,7 +88,7 @@ To the west is the way to the first jungle found in minecraft explorations
 
 **Unnamed village 2**
 - xyz: -2149 81 -998
-- ![](http://i.imgur.com/B79t08J.jpg)
+- ![](http://i.imgur.com/9eB8anQ.jpg)
 
 **Unnamed village 3**
 - xyz: -3304 76 -1547
