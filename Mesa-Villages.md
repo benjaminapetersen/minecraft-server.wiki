@@ -35,6 +35,7 @@ Spawn and the early exploration
 
 **Unnamed Village**
 - Past Kokiri, then to west towards jungle
+- There is a desert temple near here, to the north a bit
 - xyz: -834 70 -1861
 - ![](http://i.imgur.com/x4UV045.jpg)
 
