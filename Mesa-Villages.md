@@ -39,6 +39,11 @@ Spawn and the early exploration
 - xyz: -834 70 -1861
 - ![](http://i.imgur.com/x4UV045.jpg)
 
+**Unnamed Village**
+- Past the above village, further northwest
+- xyz: -1320 70 -1983
+- ![](http://i.imgur.com/KMKQbcj.jpg)
+
 **Edoras**
 - The castle of horses
 - xyz:461 78 -548
