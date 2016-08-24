@@ -1,2 +1,2 @@
-- [] foo bar baz
-- [] bam
+- [ ] foo bar baz
+- [ ] bam
