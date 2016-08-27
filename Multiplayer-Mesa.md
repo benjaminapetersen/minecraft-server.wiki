@@ -33,4 +33,7 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 - East ice plain spikes
    - xyz: 5917 89 -204
 
+- Far east mesa
+   - mineshaft1 xyz: 5788 74 -838
+
 - West jungle mineshaft
