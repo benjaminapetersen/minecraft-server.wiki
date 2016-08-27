@@ -30,4 +30,7 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 - East desert mesa villag
    - xyz: 4273 83 -462
 
+- East ice plain spikes
+   - xyz: 5917 89 -204
+
 - West jungle mineshaft
