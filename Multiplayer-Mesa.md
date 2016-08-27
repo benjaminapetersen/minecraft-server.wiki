@@ -16,3 +16,10 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 ## Fortresses
 
 ## Nether Things
+
+## Mineshafts
+
+- Giant spruce forest with a mineshaft
+- xyx: 1531 92 119
+
+- jungle mineshaft
