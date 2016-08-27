@@ -11,7 +11,7 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 - Desert Temple 2
 
 ## Ocean Monuments
-
+- east monument xyz: 1730 72 -439
 
 ## Fortresses
 
