@@ -36,4 +36,6 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 - Far east mesa
    - mineshaft1 xyz: 5788 74 -838
 
+- Far east desert
+   - village xyz: 5796 92 -1787
 - West jungle mineshaft
