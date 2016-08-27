@@ -27,4 +27,7 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 - East Mooshroom island off cost of snow biome
    - xyz: 3860 64 1623
 
+- East desert mesa villag
+   - xyz: 4273 83 -462
+
 - West jungle mineshaft
