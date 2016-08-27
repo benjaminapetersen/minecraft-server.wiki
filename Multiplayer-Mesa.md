@@ -19,9 +19,12 @@ There are a lot of villages in this world. See the [[Mesa Villages]] page.
 
 ## Mineshafts
 
-- Giant spruce forest with a mineshaft x2
+- East Giant spruce forest with a mineshaft x2
   - mineshaft1 xyx: 1531 92 119
   - mineshaft2: xyz: 1962 69 174
   - floating area: xyz: 2413 75 -13
 
-- jungle mineshaft
+- East Mooshroom island off cost of snow biome
+   - xyz: 3860 64 1623
+
+- West jungle mineshaft
