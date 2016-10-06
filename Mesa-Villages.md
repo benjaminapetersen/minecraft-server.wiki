@@ -1,5 +1,7 @@
 Villages directory.
 
+see Clockwork City of Goug for main city
+
 ## Known World
 - first, need a good map for context. standard north, south, east, west
 
