@@ -1,6 +1,7 @@
 # minecraft-server wiki
 
 ## Worlds
+- 2018 [[2018-All-Biomes]]
 - Arda [[Multiplayer Mesa]]
  - Starts in a Mesa, all kinds of neat things
  - seed: 
